@@ -1,0 +1,137 @@
+script	input_files_or_prefixes	direct_packages
+assemble/ED1.R		cowplot, ggplot2, ggtree, ggtreeExtra, ragg
+assemble/ED10.R		cowplot, ggplot2, magick, ragg, rlang, scales
+assemble/ED2.R		cowplot, ggplot2, ragg
+assemble/ED3.R		cowplot, ggplot2, ragg
+assemble/ED4.R		cowplot, ggplot2, ragg
+assemble/ED5.R		cowplot, ggplot2, magick, ragg
+assemble/ED6.R		cowplot, ggplot2, ragg
+assemble/ED7.R		cowplot, ggplot2, ragg
+assemble/ED8.R		cowplot, ggplot2, ragg
+assemble/ED9.R		cowplot, ggplot2, ragg
+assemble/F1.R		ragg
+assemble/F2.R		ragg
+assemble/F3.R		cowplot, ragg
+assemble/F4.R		cowplot, ragg, rlang, scales
+assemble/F5.R		ragg
+assemble/F6.R		cowplot, ragg, svglite
+assemble/S7_10.R		cowplot
+common/Fig1_common.R		Rmpfr, ape, cowplot, data.table, dplyr, ggplot2, ggplotify, ggtext, ggtree, ggtreeExtra, gridExtra, magick, patchwork, pheatmap, png, ragg, scales, showtext, sysfonts, tidyr
+common/Fig2_common.R		Rmpfr, cowplot, data.table, dplyr, ggplot2, ggpointdensity, ggpubr, ggsignif, patchwork, qvalue, ragg, scales, showtext, sysfonts
+common/Fig3_common.R		cowplot, data.table, dplyr, ggbreak, ggh4x, ggplot2, ggpubr, patchwork, ragg, readr, scales, tidyr
+common/Fig4_common.R		ComplexUpset, cowplot, data.table, dplyr, ggplot2, ggplotify, ggpubr, magick, patchwork, purrr, ragg, scales, tidyr
+common/Fig5_common.R		GGally, Hmisc, RColorBrewer, Rmpfr, cowplot, dplyr, ggh4x, ggplot2, ggplotify, gridExtra, pheatmap, ragg, readxl, scales, tidyr
+common/Fig6_common.R	data/mainfig/Fig6	ape, ggplot2
+common/Fig6def_bars_common.R		cowplot
+common/labels.R		ggplot2, patchwork
+common/supplementary.R		cowplot, data.table, ggplot2, ragg, scales
+common/values.R	data/figures/values.tsv	
+panels/extended/ED10a.R	data/gwas/8.27/VWND/case.covsex.assoc.txt	data.table, ggmanh, ggplot2, ragg
+panels/extended/ED10b.R	data/figures/locus_examples/chr5_30871347.tpm	cowplot, dplyr, ggplot2
+panels/extended/ED10c.R	data/lycgtexplot/loci/chr5	cowplot, ggplot2, patchwork
+panels/extended/ED10d.R	data/figures/values.tsv, data/lycgtexplot/loci/chr5	cowplot, ggplot2
+panels/extended/ED10e.R	data/figures/locus_examples/chr5_30871347.pheno	cowplot, ggplot2, scales
+panels/extended/ED10f.R	data/lycgtexplot/gene_features/3aqtl_gene/LYC21321/correlation_GO/3aqtl_liver_chr5.0.2_GO_results.txt	cowplot, dplyr, ggplot2
+panels/extended/ED1_legend.R		ape, cowplot, data.table, ggplot2, ggtree, ggtreeExtra, ragg
+panels/extended/ED1a.R	data/lycgtexplot/1.TPM/PSI	ape, cowplot, data.table, ggplot2, ggtree, ggtreeExtra, ragg
+panels/extended/ED1b.R	data/lycgtexplot/1.TPM/3a	ape, cowplot, data.table, ggplot2, ggtree, ggtreeExtra, ragg
+panels/extended/ED1c.R	data/figures/values.tsv	Rmpfr, cowplot, data.table, dplyr, ggplot2, ragg, scales, tidyr
+panels/extended/ED1d.R	data/figures/features/LYC_plot/gene/gene_exon	Rmpfr, cowplot, dplyr, ggplot2, ragg, tidyr
+panels/extended/ED1e.R	data/figures/features/LYC_plot/gene_conservation_scores	Rmpfr, cowplot, dplyr, ggplot2, ragg, tidyr
+panels/extended/ED1f.R	data/figures/features/LYC_plot/gene/GC_density	Rmpfr, cowplot, dplyr, ggplot2, ragg, tidyr
+panels/extended/ED1g.R	data/lycgtexplot/gene_features/GENE_data	Rmpfr, cowplot, data.table, dplyr, ggplot2, ggpubr, ragg
+panels/extended/ED1h.R	data/lycgtexplot/gene_features/GENE_data	Rmpfr, cowplot, data.table, dplyr, ggplot2, ggpubr, ragg
+panels/extended/ED1i.R	data/figures/features/genotype_concordance/merged_all_results.txt	Rmpfr, cowplot, data.table, dplyr, ggplot2, gridExtra, ragg, scales, tidyr
+panels/extended/ED2abc.R	data/lycgtexplot/7.peer	cowplot, data.table, dplyr, ggplot2, scales, tidyr
+panels/extended/ED2de.R	data/lycgtexplot/lead_qtl/re, data/lycgtexplot/lead_qtl/src	Rmpfr, cowplot, data.table, dplyr, ggplot2, ggpointdensity, ggpubr, ggsignif, qvalue, ragg, scales, tidyr
+panels/extended/ED2fghi.R	data/figures/values.tsv, data/lycgtexplot/ase/src	Rmpfr, cowplot, data.table, dplyr, ggplot2, ggpointdensity, ggpubr, ggsignif, qvalue, ragg, scales, tidyr
+panels/extended/ED2j.R	data/figures/features/LYC_plot/cor/fr	cowplot, dplyr, ggplot2, purrr, ragg, readr, scales, tidyr
+panels/extended/ED2kl.R	data/lycgtexplot/independent_qtl/re	Rmpfr, cowplot, data.table, dplyr, ggplot2, ggpointdensity, ggpubr, ggsignif, qvalue, ragg, scales, tidyr
+panels/extended/ED3abcdefjk.R	data/lycgtexplot/13.indh2, data/lycgtexplot/independent_qtl/re	Rmpfr, cowplot, data.table, dplyr, ggplot2, ggpointdensity, ggpubr, ggsignif, qvalue, ragg, scales, tidyr
+panels/extended/ED3ghi.R	data/lycgtexplot/independent_qtl/re	cowplot, data.table, dplyr, ggplot2, ggsignif, scales
+panels/extended/ED3lmn.R	data/figures/values.tsv, data/lycgtexplot/19.trancount	cowplot, data.table, dplyr, ggplot2, ggpubr, scales
+panels/extended/ED4abcde.R	data/ext/ef4.atac/ATAC-seq_tss	cowplot, dplyr, ggplot2, scales
+panels/extended/ED4fgh.R	data/ext/ef4.atac/ATAC-seq_upset	ComplexUpset, cowplot, dplyr, ggplot2, scales, tidyr
+panels/extended/ED5a.R	data/ext/ef5a.chr19_22672610_cluster_plot, data/reference/lyc.bestGeneModels.gff3	cowplot, data.table, dplyr, ggplot2, rtracklayer, scales, stringr
+panels/extended/ED5bc.R	data/figures/coregulated_clusters	cowplot, data.table, dplyr, ggbreak, ggplot2, ggpubr, ragg, readr, scales, tidyr
+panels/extended/ED5de.R	data/figures/coregulated_rate	cowplot, data.table, dplyr, ggbreak, ggplot2, ggpubr, ragg, readr, scales, tidyr
+panels/extended/ED5fg.R	data/figures/coregulated_direction	cowplot, data.table, dplyr, ggbreak, ggplot2, ggpubr, ragg, readr, scales, tidyr
+panels/extended/ED5h.R	data/ext/tad_example, data/figures/tad/chr14.png, data/reference/lyc.geneModels(1).gff3	IRanges, cowplot, dplyr, ggplot2, ggrepel, gtable, magick, patchwork, rtracklayer, scales
+panels/extended/ED6abc.R	data/figures/values.tsv, data/lycgtexplot/20.sex	cowplot, data.table, dplyr, ggplot2, readxl, scales
+panels/extended/ED6d.R	data/ext/sex_specific_locus	cowplot, dplyr, ggplot2, ggrepel, patchwork
+panels/extended/ED6e.R	data/figures/sex_specific	cowplot, dplyr, ggplot2
+panels/extended/ED6f.R	data/ext/ef6f.CMT_cir	circlize, cowplot, dplyr, magick, ragg
+panels/extended/ED6ghi.R	data/ext/ef6ghi.CMT_barplot/TRANS3A, data/ext/ef6ghi.CMT_barplot/TRANSE, data/ext/ef6ghi.CMT_barplot/TRANSS	cowplot, dplyr, purrr, scales, tidyverse
+panels/extended/ED7a.R	data/lycgtexplot/loci/chr16	cowplot, ggplot2
+panels/extended/ED7b.R	data/figures/values.tsv, data/lycgtexplot/loci/chr16	cowplot, dplyr, ggplot2
+panels/extended/ED7c.R	data/figures/locus_examples/wgs.tpm.txt	cowplot, dplyr, ggplot2
+panels/extended/ED7d.R	data/lycgtexplot/gene_features/sqtl_gene/LYC08640/correlation_GO/sqtl_liver_chr16.0.2_GO_results.txt	cowplot, dplyr, ggplot2
+panels/extended/ED7e.R	data/ext/coloc_pvalues/coloc.gwas.forplot.p2.txt	cowplot, dplyr, ggplot2, scales
+panels/extended/ED7f.R	data/ext/coloc_independent/0.8eqtl.ind.sum.P.txt	cowplot, dplyr, ggplot2, readr
+panels/extended/ED8abc.R	data/figures/mashr_heatmaps	GGally, Hmisc, RColorBrewer, cowplot, dplyr, ggplot2, ggplotify, gridExtra, ragg, readr, scales, tidyr
+panels/extended/ED8d.R	data/lycgtexplot/mashr_afc/PCGsAndLncRNA_shared_groups/raw_afc	cowplot, dplyr, ggplot2
+panels/extended/ED8ef.R	data/lycgtexplot/mashr_afc/3utr_shared_groups/3utr_shared_plots_raw_afc_tpmexpr, data/lycgtexplot/mashr_afc/leafcutterSqtl_shared_groups/leafcutterSqtl_shared_plots_raw_afc_tpmexpr	cowplot, dplyr, ggplot2
+panels/extended/ED8g.R	data/lycgtexplot/mashr_afc	cowplot, dplyr, ggplot2
+panels/extended/ED9a.R	fig/panels/ExtendedDataFig9a_3D.png	cowplot, ggplot2, magick
+panels/extended/ED9a.py	data/figures/ED9/mashR_direction.txt	matplotlib, numpy, pandas
+panels/extended/ED9b.R	data/figures/ED9/muscle_splenic.forplot.txt	cowplot, dplyr, ggplot2, readr
+panels/extended/ED9c.R	data/figures/mashr/sqtl, data/figures/values.tsv	cowplot, ggplot2
+panels/extended/ED9d.R	data/figures/mashr/sqtl, data/figures/values.tsv	cowplot, ggplot2
+panels/extended/ED9e.R	data/figures/mashr/sqtl, data/figures/values.tsv	cowplot, ggplot2
+panels/extended/ED9f.R	data/figures/mashr/utr, data/figures/values.tsv	cowplot, ggplot2
+panels/extended/ED9g.R	data/figures/mashr/utr, data/figures/values.tsv	cowplot, ggplot2
+panels/extended/ED9h.R	data/figures/mashr/utr, data/figures/values.tsv	cowplot, ggplot2
+panels/main/F1a.R	data/assets/Fig1a/anew_91_414.png	magick
+panels/main/F1b.R	data/figures/values.tsv, data/lycgtexplot/2.RNAreadnum	scales
+panels/main/F1c.R	data/lycgtexplot/1.TPM/gene	cowplot
+panels/main/F1d.R	data/figures/human_orthologs/1.human_lyc_heatmap_human.txt, data/figures/human_orthologs/1.human_lyc_heatmap_lyc.txt, data/figures/human_orthologs/fish.png, data/figures/human_orthologs/human.png	ggplotify
+panels/main/F1e.R	data/figures/features/LYC_plot/gene/gene_length	ggplot2
+panels/main/F1f.R	data/lycgtexplot/chromosome_counts/count.txt	scales
+panels/main/F1g.R	data/lycgtexplot/4.DNAmaf/ID.SNP.AF.txt	ggplot2
+panels/main/F1h.R	data/figures/variant_annotation/sneff_count.txt	dplyr, ggplot2
+panels/main/F1i.R	data/figures/features/genotype_concordance/merged_all_results.txt	
+panels/main/F2abc.R	data/figures/values.tsv, data/lycgtexplot/cis_gene_counts/re	cowplot, dplyr, ggplot2, ggpubr
+panels/main/F2d.R	data/lycgtexplot/lead_qtl/src	
+panels/main/F2e.R	data/figures/spleen_validation	ggplot2
+panels/main/F2f.R	data/lycgtexplot/lead_qtl/re	scales
+panels/main/F2g.R	data/figures/values.tsv, data/lycgtexplot/ase/src	ggplot2, scales
+panels/main/F2h.R	data/lycgtexplot/independent_qtl/re	
+panels/main/F2ijkl.R	data/lycgtexplot/13.indh2, data/lycgtexplot/independent_qtl/re	ggplot2, scales
+panels/main/F3ab.R	data/lycgtexplot/atac_enrichment/atacrnrichout/renew, data/lycgtexplot/variant_enrichment	cowplot
+panels/main/F3c.R	data/figures/cisQTL_finemap_overlap/credible_set_sizes.tsv	data.table, scales
+panels/main/F3d.R	data/figures/cisQTL_finemap_overlap	ggplot2, scales
+panels/main/F3e.R	data/figures/coregulated_rate/6.co-regulated_rate_plot_eqtl.txt	ggplot2, scales
+panels/main/F3f.R	data/figures/coregulated_direction/pcg.direction.txt	ggplot2
+panels/main/F3g.R	data/figures/coregulated_clusters/3.gene_cluster_violin_pcg.all.tissue.txt	ggplot2, ggpubr
+panels/main/F3h.R	data/figures/tad/5.TADbootstarp_plot_sametad_all.txt	dplyr, ggplot2, scales
+panels/main/F4a.R	data/lycgtexplot/17.jacknifeandqtlenrich	data.table, ggplot2
+panels/main/F4b.R	data/figures/coloc/upset.txt	ComplexUpset, dplyr, ggplot2, scales
+panels/main/F4c.R	data/figures/coloc/ratio_0.5.3utr.all.txt, data/figures/coloc/ratio_0.5.eqtl.all.txt, data/figures/coloc/ratio_0.5.sqtl.all.txt	cowplot
+panels/main/F4d.R	data/gwas/8.27/WSD/case.covsex.assoc.txt	data.table, ggmanh, ggplot2, ragg
+panels/main/F4e.R	data/figures/loci/LYC06352.WSD.cissqtl.coloc0.5.txt, data/figures/loci/WSD	ggplot2, patchwork
+panels/main/F4f.R	data/figures/loci/WSD, data/figures/values.tsv	ggplot2, scales
+panels/main/F4g.R	data/figures/locus_examples/WSD.tpm.txt	ggplot2
+panels/main/F4h.R	data/figures/locus_examples/WSD.pheno.new.txt	cowplot
+panels/main/F4i.R	data/lycgtexplot/gene_features/sqtl_gene/LYC06352/correlation_GO/sqtl_kidney_chr14.0.2_GO_results.txt	cowplot, dplyr, ggplot2
+panels/main/F4j.R	data/figures/best_tissue/Morphological.txt, data/figures/best_tissue/Slaughter.txt, data/figures/best_tissue/diet.txt, data/figures/best_tissue/disease.txt, data/figures/best_tissue/fatty_acids.txt	ggplot2, scales
+panels/main/F5abc.R	data/figures/mashr_heatmaps/11.marshR_heatmapplot_3a.z.matrix2.txt.xlsx, data/figures/mashr_heatmaps/11.marshR_heatmapplot_eqtl.z.matrix2.txt.xlsx, data/figures/mashr_heatmaps/11.marshR_heatmapplot_sqtl.z.matrix2.txt.xlsx	GGally, cowplot, ggplotify, scales
+panels/main/F5d.R	data/figures/clustering/rand_index.txt	ggplotify
+panels/main/F5e.R	data/figures/sharing_coloc	cowplot, ggh4x, scales
+panels/main/F5f.R	data/figures/values.tsv	
+panels/main/F5g.R	data/figures/mashr/eqtl, data/figures/values.tsv	ggplot2
+panels/main/F5h.R	data/figures/mashr/eqtl, data/figures/values.tsv	ggplot2
+panels/main/F5i.R	data/figures/mashr/eqtl, data/figures/values.tsv	ggplot2
+panels/main/F6a.R	data/mainfig/Fig6	ape, ggtree, png
+panels/main/F6bcfg.R	data/evolution/cross_species, data/mainfig/Fig6	scales
+panels/main/F6de.R	data/evolution/egene/by_comparison, data/mainfig/Fig6	qvalue, scales
+panels/main/F6hi.R	data/evolution/regional/LYC_YD., data/mainfig/Fig6, data/mainfig/Fig6/regional_afc/*.	
+panels/main/F6j.R	data/mainfig/Fig6	
+panels/main/F6k.R	data/mainfig/Fig6	
+panels/main/F6l.R	data/mainfig/Fig6	
+panels/main/F6m.R	data/mainfig/Fig6	
+panels/supplementary/S1_6.R	data/lycgtexplot/13.indh2/h2, data/lycgtexplot/gene_features/GENE_data, data/lycgtexplot/independent_qtl/re	ggplot2, scales
+panels/supplementary/S7_10.R	data/evolution/cross_species, data/evolution/egene/by_comparison, data/evolution/pooled, data/evolution/regional/LYC_YD., data/mainfig/Fig6, data/mainfig/Fig6/regional_afc/*.	cowplot, qvalue, scales
+panels/supplementary/S8ab.R	data/evolution/egene/by_comparison/LYC_polyactis.muscle.pval_beta.union.txt	scales
+panels/supplementary/lead_qtl.R	data/lycgtexplot/lead_qtl/re, data/lycgtexplot/lead_qtl/src	Rmpfr, cowplot, data.table, dplyr, ggplot2, ggpointdensity, ggpubr, ggsignif, qvalue, ragg, scales, tidyr
+panels/supplementary/ranks.R	data/lycgtexplot/13.indh2, data/lycgtexplot/independent_qtl/re	Rmpfr, cowplot, data.table, dplyr, ggplot2, ggpointdensity, ggpubr, ggsignif, qvalue, ragg, scales, tidyr
+prepare/extract_mash_lfsr_for_extfig9.R		data.table

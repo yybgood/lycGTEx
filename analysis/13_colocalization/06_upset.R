@@ -1,0 +1,12 @@
+# Long-form results from the same study universe as 03_support.R.
+a <- commandArgs(TRUE)
+x <- read.delim(a[1])
+id <- paste(x$chr,x$pos,sprintf("%.17g",x$p),sep="_")
+hit <- x$p<1e-6 & ifelse(x$method=="ecaviar",x$clpp>0.01,x$pp4>0.5)
+methods <- c("abf","independent","susie","ecaviar")
+sets <- lapply(methods,function(m) unique(id[which(hit & x$method==m)]))
+n <- max(lengths(sets))
+stopifnot(n>0)
+out <- as.data.frame(lapply(sets,function(v) v[seq_len(n)]))
+names(out) <- c("coloc","independent_coloc","coloc_susie","eCAVIAR")
+write.table(out,a[2],row.names=FALSE,quote=FALSE,sep="\t",na="")

@@ -19,3 +19,17 @@ We analyzed 215 economically important traits, including 38 morphological traits
 The repository includes the analysis code and Fig. 1a. For the Fig. 1a panel, copy [the illustration](assets/fig1a.png) to `data/assets/Fig1a/anew_91_414.png`. Supply sequencing data, sample maps, reference files, summary tables and other image assets locally. Several steps were reconstructed from the study methods where original scripts were incomplete. The workflow has not been rerun end to end. Use the module notes to check inputs and assumptions.
 
 Run the small analysis checks from the repository root with `Rscript --vanilla tests/check.R`.
+
+## Citation
+
+This repository accompanies the manuscript *A multi-tissue xQTL atlas of large yellow croaker and its implications for other sciaenids*.
+
+To cite the software, include the commit hash or release tag you used. Citation metadata is available in [CITATION.cff](CITATION.cff).
+
+> LycGTEx contributors. *LycGTEx: Analysis and figure code for the large yellow croaker xQTL atlas* [Computer software]. GitHub. https://github.com/yybgood/lycGTEx
+
+## License
+
+- **Code and documentation** are available under the [MIT License](LICENSE). Third-party software remains subject to its own license.
+- **Figures and illustrations**, including [Fig. 1a](assets/fig1a.png), are excluded from the MIT License. All rights are reserved by their respective copyright holders. Please obtain permission for reuse where required.
+- **Research data** are excluded from the MIT License. Follow the access, attribution and reuse terms of each original data provider.

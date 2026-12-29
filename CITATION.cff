@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this software and include the commit or release you used."
+type: software
+title: "LycGTEx: Analysis and figure code for the large yellow croaker xQTL atlas"
+authors:
+  - name: "LycGTEx contributors"
+repository-code: "https://github.com/yybgood/lycGTEx"
+license: MIT
